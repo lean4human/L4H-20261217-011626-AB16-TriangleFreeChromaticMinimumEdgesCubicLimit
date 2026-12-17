@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011626-AB16-TriangleFreeChromaticMinimumEdgesCubicLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "44f5f84fce6d27339044b9dc1fd181d3b869664f045a4982f5ddb3e4c5237b08",
+      "source": {
+        "revision": "373782ab40be83d9b1320a359e366070324dfb48",
+        "path": "README.md",
+        "sha256": "6ffe86c384ea683e8e0114220024a13326bef69e818c8b2ab8ce2766d3337f32",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "P 575, pp. 255–256 (PDF pp. 3–4), the minimum-edge definition and the displayed limit on p. 256.",
+        "prior_credit": "Paul Erdős proposed the finite limit. Theorem 1 of Davies and Illingworth implies that the normalized minimum edge count diverges to positive infinity."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $e_3(k)$ be the minimum number of edges among triangle-free graphs with chromatic number exactly $k$. Does there exist a finite real number $C$ such that\n$$\n\\lim_{k\\to\\infty}\\frac{e_3(k)}{k^3}=C?\n$$",
+          "title": "Erdős’s cubic-limit conjecture for the minimum edge count",
+          "value": "This tests the exact cubic normalization in the original paper and isolates the logarithmic correction to the minimum edge count."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，令 $e_3(k)$ 为色数恰为 $k$ 的无三角形图的最少边数。是否存在有限实数 $C$，使得\n$$\n\\lim_{k\\to\\infty}\\frac{e_3(k)}{k^3}=C\n$$",
+          "title": "Erdős 关于无三角形图最少边数的立方归一化极限猜想",
+          "value": "本题检验原文的立方归一化，并明确最少边数增长中的对数修正。"
+        }
+      }
+    }
+  }
 }
